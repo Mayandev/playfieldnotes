@@ -1,21 +1,31 @@
-<p align="center"><sub>FIELD NOTES &nbsp; / &nbsp; THE LAST OF US PART II + REMASTERED</sub></p>
+<p align="center"><sub>FIELD NOTES &nbsp; / &nbsp; THE LAST OF US PART I &amp; PART II</sub></p>
 
 <h1 align="center">Play Field Notes</h1>
 
 <p align="center">
   A pocket guide for players who want a clue before the answer.<br>
-  <strong>14 safes &nbsp; · &nbsp; 3 keypads &nbsp; · &nbsp; 25 workbenches</strong>
+  <strong>Two campaigns &nbsp; · &nbsp; 70 locations &nbsp; · &nbsp; Separate checklists</strong>
 </p>
 
 <p align="center">
-  <a href="https://playfieldnotes.com/the-last-of-us-2/"><strong>Open the interactive checklist →</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://playfieldnotes.com/the-last-of-us-2/chapters/jackson/">Start in Jackson</a>
+  <a href="https://playfieldnotes.com/"><strong>Open the game library →</strong></a>
 </p>
 
-<a href="https://playfieldnotes.com/the-last-of-us-2/"><img src="https://playfieldnotes.com/assets/cover.jpg" width="100%" alt="A lone traveler looks out over Seattle from a wooded ridge in the Field Notes illustration."></a>
+<a href="https://playfieldnotes.com/"><img src="https://playfieldnotes.com/assets/library.jpg" width="100%" alt="The sunset highway of Part I and the Seattle skyline of Part II, illustrated by Field Notes."></a>
 
-## What are you looking for?
+## [The Last of Us Part I](https://playfieldnotes.com/the-last-of-us-1/)
+
+PS5 &amp; PC remake · 28 locations · [Start in The Outskirts →](https://playfieldnotes.com/the-last-of-us-1/chapters/the-outskirts/)
+
+| Field guide | In the game |
+| :--- | :--- |
+| [Safe codes in story order](https://playfieldnotes.com/the-last-of-us-1/safe-codes/) | Locate the four clues and loot all four safes for **Sticky Fingers**. |
+| [Shiv doors](https://playfieldnotes.com/the-last-of-us-1/shiv-doors/) | Know when to save a shiv for the 13 locked doors in **Master of Unlocking**. |
+| [Workbench locations](https://playfieldnotes.com/the-last-of-us-1/workbench-locations/) | Find all 11 benches, from the museum loading dock to the underground tunnel. |
+
+## [The Last of Us Part II](https://playfieldnotes.com/the-last-of-us-2/)
+
+Original &amp; Remastered · 42 locations · [Start in Jackson →](https://playfieldnotes.com/the-last-of-us-2/chapters/jackson/)
 
 | Field guide | In the game |
 | :--- | :--- |
